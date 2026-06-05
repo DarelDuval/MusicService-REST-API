@@ -1,0 +1,60 @@
+### GET request to example server
+GET https://examples.http-client.intellij.net/get
+  ?generated-in=IntelliJ IDEA
+
+
+### Create user
+POST http://localhost:8888/users
+Content-Type: application/json
+
+{
+  "username": "antonetti",
+  "email": "antonetti@mail.com"
+}
+###
+
+
+### Alle User erhalten
+GET http://localhost:8888/users
+###
+
+
+
+### Ein bestimmter User erhalten
+
+GET http://localhost:8888/users/3
+###
+
+### Ein User löschen
+DELETE http://localhost:8888/users/3
+###
+
+### Ein Song anlegen
+
+POST http://localhost:8888/songs
+Content-Type: application/json
+
+{
+  "songName" : "mayday",
+  "genre": "rumba"
+}
+###
+
+### Ein erstellter Song einen Nutzer anordnen
+
+POST http://localhost:8888/users/1/songs/1
+###
+
+### Remove song from user
+DELETE http://localhost:8888/users/1/songs/1
+
+###
+
+### Delete song
+DELETE http://localhost:8888/songs/1
+
+###
+
+### Delete user
+DELETE http://localhost:8888/users/1
+
